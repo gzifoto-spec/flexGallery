@@ -17,7 +17,7 @@ The layout automatically adapts to different screen sizes, organizing items neat
 
 ---
 
-<img src="img/Screenshot.png">
+<a href="https://gzifoto-spec.github.io/flexGallery/" target="_blank"><img src="img/Screenshot.png"></a>
 
 ## 🧩 How It Works
 
