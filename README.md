@@ -17,6 +17,8 @@ The layout automatically adapts to different screen sizes, organizing items neat
 
 ---
 
+<img src="img/Screenshot.png">
+
 ## 🧩 How It Works
 
 ### **HTML Layout**
